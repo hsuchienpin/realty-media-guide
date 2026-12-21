@@ -2,19 +2,20 @@
 <style>
 :root{color-scheme:light;--ink:#18352c;--muted:#48655a;--paper:#f6f6ef;--leaf:#165c48;--line:#d6e2d8;--mint:#e6f3e9;--white:white}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 system-ui,sans-serif}header,main,footer{max-width:60rem;margin:auto;padding:1.5rem clamp(1rem,4vw,2.5rem)}header{padding-top:3rem}.eyebrow{font-size:.8rem;font-weight:750;letter-spacing:.12em;color:var(--leaf)}h1{font-size:clamp(2.1rem,7vw,4.4rem);line-height:1.12;margin:.3em 0}.lead{font-size:1.15rem;max-width:36rem}h2{line-height:1.3;margin-top:0}.notice,section{background:var(--white);border:1px solid var(--line);border-radius:1.25rem;padding:clamp(1rem,4vw,1.8rem);margin-bottom:1rem}.notice{background:var(--mint)}p{margin:.45em 0 1em}.notice p,p:last-child{margin-bottom:0}.flow{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:.65rem;padding:0;margin:1rem 0}.flow li{padding:.75rem;border-radius:.8rem;background:var(--mint)}.flow strong{display:block}.label{color:var(--muted);font-size:.85rem}details{border-top:1px solid var(--line);padding:.8rem 0}summary{cursor:pointer;font-weight:720}details:last-child{padding-bottom:0}.tree{display:block;white-space:pre-wrap;overflow-wrap:anywhere;padding:1rem;background:#f1f5f0;border-radius:.7rem;font:inherit;color:var(--leaf)}fieldset{padding:0;border:0;margin:0}legend{font-weight:700;margin-bottom:.55rem}.check label{display:flex;gap:.65rem;align-items:flex-start;padding:.55rem 0}.check input{margin-top:.35rem;inline-size:1.12rem;block-size:1.12rem;accent-color:var(--leaf);flex:none}.count{color:var(--leaf);font-weight:700}.report{padding:.7rem 1rem;border-radius:.7rem;background:var(--mint);margin:.7rem 0}button{font:inherit;border:1px solid var(--leaf);border-radius:.6rem;background:white;color:var(--leaf);padding:.38rem .8rem;cursor:pointer}button:hover{background:var(--mint)}:focus-visible{outline:3px solid #b45309;outline-offset:4px}footer{color:var(--muted);font-size:.9rem}@media(max-width:520px){header{padding-top:1.8rem}.flow{grid-template-columns:1fr}.flow li{padding:.55rem .75rem}.flow strong{display:inline;margin-right:.4rem}}
-</style></head><body>
-<header><div class="eyebrow">美圖冒泡</div><h1>你拍房子，<br>我們幫你做宣傳。</h1><p class="lead">把物件資料、照片和影片交給我們，就能做成售屋 DM、社群圖和看屋短片。</p></header>
-<main>
-<aside class="notice"><strong>這裡是說明頁，不能上傳或送件。</strong><p>共用資料夾和送件表會另外傳給你。</p></aside>
-<section aria-labelledby="deliverables"><h2 id="deliverables">能幫你做什麼？</h2>
-<details open><summary>售屋 DM 和社群圖</summary><p>用你拍的照片，把價格、格局和賣點排好。可以印成 A4，也可以做成適合傳 LINE 或發社群的圖片。</p></details>
-<details><summary>看屋短片</summary><p>把你實拍的幾段影片剪成一支短片，加上物件重點和字幕。想主打採光或大客廳，送件時告訴我們就好。</p></details></section>
-<section aria-labelledby="prepare"><h2 id="prepare">第一次，先準備這些</h2><p>先確認你打得開我們傳的<strong>共用資料夾</strong>和<strong>送件表</strong>。如果你有喜歡的舊 DM 或短片，挑幾份放到「風格範本」，讓我們知道你喜歡哪種樣子。沒有範本也可以送件。</p></section>
-<section aria-labelledby="steps"><h2 id="steps">有新案件時，照這三步</h2><ol class="flow"><li><strong>1．上傳</strong><span class="label">放入物件資料</span></li><li><strong>2．填單</strong><span class="label">告訴我們要做什麼</span></li><li><strong>3．取件</strong><span class="label">看過成品再使用</span></li></ol>
-<details open><summary>1．放好 PDF、照片和影片</summary><p>在共用的「案件」裡，給這個物件建一個資料夾，例如「採光兩房」。把物件 PDF 和照片放進「原始素材」。要做短片，再放你實拍的影片。</p></details>
-<details><summary>2．傳完，再填送件表</summary><p>貼上這個案件資料夾的連結，選要做 DM、社群圖或短片。有特別交代就寫一句，例如「主打採光，不要露出門牌」。</p></details>
-<details><summary>3．回到同一個案件拿成品</summary><p>做好後會放在「成品」。先看價格、文字和畫面對不對；要改的話，再填一次送件表，不用重傳原本的檔案。</p></details></section>
-<section aria-labelledby="check-title"><h2 id="check-title">送出前，勾一下</h2><form id="checkform"><fieldset class="check"><legend>給自己檢查用，不會送出資料。</legend><label><input type="checkbox"> 物件 PDF 已放好</label><label><input type="checkbox"> 照片和要用的影片都傳完了</label><label><input type="checkbox"> 已複製這個案件資料夾的連結</label><label><input type="checkbox"> 已想好要做什麼，有特別交代就一起填</label></fieldset><div class="report" role="status" id="report">已核對 0／4 項。</div><button type="reset">清空勾選</button></form></section>
+nav{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:1.2rem}nav a{color:var(--leaf);background:white;padding:.35rem .7rem;border-radius:.6rem;border:1px solid var(--line)}section h2{scroll-margin-top:1rem}ol{padding-left:1.4em}li+li{margin-top:.3rem}</style></head><body>
+<header><div class="eyebrow">美圖冒泡｜房仲操作指引</div><h1>你拍房子，<br>我們幫你做宣傳。</h1><p class="lead">用物件照片做售屋 DM、社群圖，也能把實拍片段剪成看屋短片。</p>
+<nav aria-label="快速跳到"><a href="#prepare">第一次準備</a><a href="#steps">有新案件</a><a href="#revise">成品要修改</a><a href="#status">案件有變動</a></nav></header>
+<main><aside class="notice"><strong>這是操作說明，不是送件入口。</strong><p>開始使用時，會另外收到私人共用資料夾和「我的案件」連結。這頁不用登入，也不用在這裡傳檔。</p></aside>
+<section aria-labelledby="deliverables"><h2 id="deliverables">可以幫你做什麼？</h2><details open><summary>售屋 DM、社群圖</summary><p>把房屋照片、價格、格局和重點排好。DM 可以印成 A4，社群圖可以傳 LINE 或發貼文。</p></details><details><summary>看屋短片</summary><p>把你實拍的片段剪成一支短片，加上重點和字幕。想先帶看客廳、主打採光，送件時寫一句就好。</p></details></section>
+<section aria-labelledby="prepare"><h2 id="prepare">第一次，先做兩件事</h2><ol><li>用受邀的帳號開啟共用資料夾和「我的案件」，確認能進去。</li><li>如果有喜歡的舊 DM 或短片，挑幾份放進「風格範本」。沒有也能送件。</li></ol></section>
+<section aria-labelledby="steps"><h2 id="steps">有新案件，照這四步</h2>
+<details open><summary>1．建立案件</summary><p>到「我的案件」填案號、案名和案件資料夾，補上簽約日、銷售期間和約別。同一間房子只建一次；再做圖片或影片時，選原本的案子就好。</p></details>
+<details><summary>2．放好原始素材</summary><p>把屋況或物件資料 PDF、照片放進該案的「原始素材」。要做短片，再放實拍影片。等檔案都傳完再送件。</p></details>
+<details><summary>3．選案件，再選要做什麼</summary><p>在「我的案件」選一案或多案，勾 DM、社群圖或短片。可寫一句交代，例如「主打採光，不要露門牌」。選多案會各自製作，不會把照片混在一起。</p></details>
+<details><summary>4．看成品、確認再用</summary><p>到該案的「成品」看或下載。先核對價格、坪數、格局和畫面，確認後再印、分享或發布。少了資料或檔案，我們會請你補。</p></details></section>
+<section aria-labelledby="revise"><h2 id="revise">成品要修改？不用重新送整案</h2><details open><summary>從要改的那個成品按「要求修改」</summary><p>只寫這次要改的地方，例如「DM 換封面」或「短片第 12 秒不要露門牌」。新版會另外存，原版不會被蓋掉。只改 DM，就不會重做影片。</p></details></section>
+<section aria-labelledby="status"><h2 id="status">賣掉了、到期了，記得回報</h2><p>同一個案件回到「我的案件」更新進度。自己成交、其他房仲成交、暫停銷售或約期有變時，請在這裡回報。已停賣的案件先不要繼續製作或使用舊廣告。</p></section>
+<section aria-labelledby="check-title"><h2 id="check-title">送出前，勾一下</h2><form id="checkform"><fieldset class="check"><legend>給自己檢查用，不會送出資料。</legend><label><input type="checkbox"> 選的是正確案件，銷售狀態已更新</label><label><input type="checkbox"> 物件 PDF 和照片已放好</label><label><input type="checkbox"> 要做短片的話，實拍影片已傳完</label><label><input type="checkbox"> 已選要做的成品，特殊交代也填好了</label></fieldset><div class="report" role="status" id="report">已核對 0／4 項。</div><button type="reset">清空勾選</button></form></section>
 </main><footer>美圖冒泡｜這個網頁只作說明，不收資料。</footer>
 <script>
 const form=document.getElementById('checkform'), report=document.getElementById('report');
