@@ -1,41 +1,58 @@
-<!doctype html><html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="美圖冒泡：幫你做售屋 DM、社群圖和看屋短片。"><title>美圖冒泡｜怎麼送件</title>
+<!doctype html><html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="美圖冒泡是房仲任務型 AI：依確認過的範本，分擔重複製圖、剪片與文件工作。"><title>美圖冒泡｜房仲任務型 AI 使用指引</title>
 <style>
 :root{color-scheme:light;--ink:#18352c;--muted:#48655a;--paper:#f6f6ef;--leaf:#165c48;--line:#d6e2d8;--mint:#e6f3e9;--white:white}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 system-ui,sans-serif}header,main,footer{max-width:60rem;margin:auto;padding:1.5rem clamp(1rem,4vw,2.5rem)}header{padding-top:3rem}.eyebrow{font-size:.8rem;font-weight:750;letter-spacing:.12em;color:var(--leaf)}h1{font-size:clamp(2.1rem,7vw,4.4rem);line-height:1.12;margin:.3em 0}.lead{font-size:1.15rem;max-width:36rem}h2{line-height:1.3;margin-top:0}.notice,section{background:var(--white);border:1px solid var(--line);border-radius:1.25rem;padding:clamp(1rem,4vw,1.8rem);margin-bottom:1rem}.notice{background:var(--mint)}p{margin:.45em 0 1em}.notice p,p:last-child{margin-bottom:0}.flow{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:.65rem;padding:0;margin:1rem 0}.flow li{padding:.75rem;border-radius:.8rem;background:var(--mint)}.flow strong{display:block}.label{color:var(--muted);font-size:.85rem}details{border-top:1px solid var(--line);padding:.8rem 0}summary{cursor:pointer;font-weight:720}details:last-child{padding-bottom:0}.tree{display:block;white-space:pre-wrap;overflow-wrap:anywhere;padding:1rem;background:#f1f5f0;border-radius:.7rem;font:inherit;color:var(--leaf)}fieldset{padding:0;border:0;margin:0}legend{font-weight:700;margin-bottom:.55rem}.check label{display:flex;gap:.65rem;align-items:flex-start;padding:.55rem 0}.check input{margin-top:.35rem;inline-size:1.12rem;block-size:1.12rem;accent-color:var(--leaf);flex:none}.count{color:var(--leaf);font-weight:700}.report{padding:.7rem 1rem;border-radius:.7rem;background:var(--mint);margin:.7rem 0}button{font:inherit;border:1px solid var(--leaf);border-radius:.6rem;background:white;color:var(--leaf);padding:.38rem .8rem;cursor:pointer}button:hover{background:var(--mint)}:focus-visible{outline:3px solid #b45309;outline-offset:4px}footer{color:var(--muted);font-size:.9rem}@media(max-width:520px){header{padding-top:1.8rem}.flow{grid-template-columns:1fr}.flow li{padding:.55rem .75rem}.flow strong{display:inline;margin-right:.4rem}}
 nav{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:1.2rem}nav a{color:var(--leaf);background:white;padding:.35rem .7rem;border-radius:.6rem;border:1px solid var(--line)}section h2{scroll-margin-top:1rem}ol{padding-left:1.4em}li+li{margin-top:.3rem}</style></head><body>
-<header><div class="eyebrow">美圖冒泡｜房仲操作指引</div><h1>拍完就上傳，<br>美圖冒泡幫你做。</h1><p class="lead">圖片、DM、看屋短片：用自己的 Google Drive 管理照片和影片，選好製作需求後，就可以去忙其他工作。</p>
-<nav aria-label="快速跳到"><a href="#prepare">第一次準備</a><a href="#templates">確認我的快選</a><a href="#steps">有新案件</a><a href="#revise">成品要修改</a><a href="#status">案件有變動</a></nav></header>
-<main><aside class="notice" id="availability"><strong>目前尚未正式開通，請勿送件或上傳真實作品。</strong><p>這是開通後的操作說明，不是送件入口。本頁不登入、不收檔，也不會送出勾選資料。請等待個別開通通知及私人入口，再依通知操作。</p><p>目前只在合成資料中測試格式檢查與流程，尚未接通正式雲端或 AI 風格分析。實際可用的成品與功能以開通通知為準。</p></aside>
-<section aria-labelledby="deliverables"><h2 id="deliverables">想製作什麼？</h2><details open><summary>售屋 DM、社群圖</summary><p>把本案照片、價格、格局和重點排好。DM 可規劃 A4 或多圖版面；社群圖方便分享。你習慣叫「三合一」或「四合一」也可以，另行確認照片張數與版面，不會自動把不同案件合成。</p></details><details><summary>案場介紹短片</summary><p>用本案的實拍片段製作短片。開通前會說明支援的剪輯方式；字幕、配樂或其他特殊編修請先確認，不能只看這份指引就當作已提供。</p></details></section>
-<section aria-labelledby="prepare"><h2 id="prepare">第一次：建立自己的 Google Drive 資料夾</h2><ol><li>登入你自己的 Google 帳號，在 <a href="https://drive.google.com/">Google Drive</a> 建立「美圖冒泡」資料夾。</li><li>點資料夾的「共用」，將開通通知指定的 Google 帳號加入為編輯者，讓系統能讀取素材及放回成品。一般存取權保持「限制」，不必公開，也不用分享整個雲端硬碟。</li><li>將這個資料夾連結提供給美圖冒泡，等確認連線成功。以下三類資料分開放，原始素材繼續由你自己管理。</li></ol><p>照片與影片使用你的 Google Drive 空間；請保留足夠容量。美圖冒泡不需要你的密碼。</p>
-<details open><summary>作品範例（待分析）——以前做過的圖片、DM、影片</summary><p>挑幾份能代表你喜好的作品。它們只供整理版型和風格，不是新案件素材，也不會直接拿裡面的 Logo、人物、價格或地址來用。沒有舊作品也可以手動建立範本。</p></details>
-<details open><summary>品牌素材庫（長期保留）——每次製作都可能用到</summary><p>提供公司名稱、Logo、個人形象／風格照，以及你指定的常用素材；請確認都是你自己提供且可以使用的內容。品牌素材與待分析作品分開，不會因為範例整理而被清掉。</p><p>新工單可選品牌素材，或沿用你設定的預設品牌。缺少必要素材會請你補，不會用別人的照片或標誌代替。更換品牌素材可另存版本，既有成品保持原樣。</p></details>
-<details><summary>案件原始檔——每一間房子自己的資料</summary><p>每案分開放物件 PDF、照片與實拍影片。不要放在作品範例或品牌素材庫；新案只會使用這一案的事實與素材。</p></details>
+<header><div class="eyebrow">美圖冒泡｜房仲任務型 AI</div><h1>把重複工作交給 AI，<br>把時間留給客戶。</h1>
+<p class="lead">你決定想要的風格、品牌與案件重點，美圖冒泡按照確認過的範本，協助反覆製作售屋圖片、看屋短片和文件。</p>
+<nav aria-label="快速跳到"><a href="#position">我們能幫什麼</a><a href="#routes">選擇使用方式</a><a href="#prepare">第一次準備</a><a href="#templates">客製範本磨合</a><a href="#steps">日常送件</a><a href="#revise">修改成品</a><a href="#status">案件有變動</a></nav></header>
+<main><aside class="notice" id="availability"><strong>目前為測試及範本磨合階段，尚未正式開通。</strong><p>本頁是未來使用說明，不是送件入口，也不會收集資料。正式功能、可套用範本及私人入口以個別開通通知為準。未收到通知前請勿在此送件或上傳真實作品。</p></aside>
+<section aria-labelledby="position"><h2 id="position">美圖冒泡不是全能 AI，而是任務型 AI</h2><p>如果你已經習慣用手機、電腦或其他 AI 修照片、做形象照、設計公版，請繼續使用你熟悉的方式。你不需要把所有設計工作搬到美圖冒泡。</p><p><strong>我們的目的，是分擔你每個案件都要重複做的工作。</strong>一次確定風格和做法，之後換物件、換資料，就能依相同規則製作，不必重新向 AI 解釋。</p></section>
+<section aria-labelledby="deliverables"><h2 id="deliverables">可以交給美圖冒泡的日常工作</h2>
+<details open><summary>A．圖片：售屋 DM、社群圖及物件文宣</summary><p>從本案照片與品牌素材挑選適合的內容，依範本裁切、排列、調整亮度等必要修整，加入姓名、電話、品牌與必要標示。三合一、四合一等版面可依已確認範本使用；不混用不同案件的照片或資料，不擅自改變屋況。</p></details>
+<details open><summary>B．影片：案場介紹、看屋短片</summary><p>從本案實拍影片選出適合片段，依範本剪輯、加入字幕、轉場、效果、品牌素材與尾卡。支援的效果與素材以開通確認為準。</p></details>
+<details><summary>C．文件：Word、PDF 等</summary><p>規劃依已確認的文件範本套用案件資料、製作常用文件。實際支援的文件種類與格式將依開通通知提供。</p></details>
+</section>
+<section aria-labelledby="routes"><h2 id="routes">第一次使用：選一條適合自己的路</h2>
+<details open><summary>快速上手：直接套用現成範本</summary><p>我們正在透過試用案件磨合製作流程，將逐步提供多種已確認的圖片與影片範本。只要有合適且已開放的範本，提供自己的品牌素材、選擇範本，即可進入日常送件。不必從零分析設計，也不必重複試做磨合。</p></details>
+<details open><summary>客製風格：建立專屬範本</summary><p>如果你有自己的版面、風格或影片做法，就一起走完以下三個步驟。這是開通前的一次性準備，不是每件工作都要重來。</p></details>
+<ol class="flow"><li><strong>1．你準備</strong>自行修好照片、去背及 Key 圖公版。</li><li><strong>2．我們分析</strong>擷取版面、風格與製作規則，人工調整。</li><li><strong>3．一起試做</strong>試做、回饋、再修改範本，確定可反覆使用。</li></ol>
+<p>現成範本可用時，直接跳過第 2、3 步。客製範本確認完成後，也會進入自己的快選清單。</p></section>
+<section aria-labelledby="prepare"><h2 id="prepare">第一次：準備自己的資料夾及素材</h2>
+<ol><li>登入自己的 Google 帳號，在 <a href="https://drive.google.com/">Google Drive</a> 建立「美圖冒泡」資料夾。</li><li>收到開通通知後，將指定 Google 帳號加入該資料夾為編輯者。一般存取權保持「限制」，不要公開或分享整個雲端硬碟。</li><li>提供資料夾連結，等確認連線成功。以下三類資料分開放。</li></ol>
+<p>照片與影片使用自己的 Google Drive 空間，美圖冒泡不需要你的密碼。</p>
+<details open><summary>品牌素材庫（長期保留）</summary><p>放你已經滿意、可以使用的公司 Logo、公司名稱、姓名、電話、證照與其他必要標示、原 QR Code、形象照。需要人物去背時，請先自行準備透明背景 PNG；需要固定設計的 Key 圖公版也請先做好。這些素材每次製作都可能會用到，請保留原件及已確認版本。</p><p>系統不代替你重新設計個人形象或重畫人物。欠缺必要素材會請你補，不用他人的照片或標誌代替。</p></details>
+<details open><summary>作品範例（待分析）：客製範本才需要</summary><p>挑選幾份最能代表你喜好的舊 DM、圖片、短片，或提供自己的公版示範。它們用來擷取通用版型、風格與製作指示，不直接沿用舊案的價格、地址或人物。選用現成範本的客戶可略過這一步。</p></details>
+<details><summary>案件原始檔：每間房子各自管理</summary><p>每案分開放物件 PDF、照片與實拍影片；不要放入作品範例或品牌素材庫。製作新案時使用本案的資料及已選品牌素材。</p></details>
 <div class="tree">我的 Google Drive／美圖冒泡
-├ 作品範例（待分析）
-├ 作品範例（封存）
 ├ 品牌素材庫（長期保留）
-└ 案件／各案的原始素材與成品</div></section>
-<section aria-labelledby="templates"><h2 id="templates">看過建議，滿意才加入我的快選</h2><ol><li>一批範例處理完成後，查看「有待確認的範本」提示。</li><li>預覽、改名與調整。「工作類型」是做什麼，例如三合一 DM、案場介紹短片；「風格」是怎麼呈現，例如日式、美式或你自己的叫法。兩者可以自由搭配，不必硬套分類。</li><li>確認通用設定沒有舊案價格、地址或素材，再明確按儲存。確認前不會自動加進快選；範例不足可手動建立。</li><li>已確認儲存且對結果滿意後，依提示自行把原作品從「待分析」移到封存，或由你本人刪除。系統不會自動刪除來源，品牌素材請繼續保留。</li></ol>
-<p>已保存的範本規則與必要預覽會獨立保留，移走原範例不會讓範本失效。忘了整理也不會重複加入；相同檔案或同內容重新上傳會辨識為已處理。要重做時，請明確選「重新分析」；失敗會提示處理，不會一直重試。</p></section>
-<section aria-labelledby="steps"><h2 id="steps">有新案件，照這四步</h2>
-<details open><summary>1．建立或選擇案件</summary><p>到私人「我的案件」填案號、案名和案件資料夾，補上簽約日、銷售期間和約別。同一間房子只建一次，追加圖片或影片時選原案。</p></details>
-<details open><summary>2．拍照、錄影後，直接上傳到本案</summary><p>把物件 PDF、照片和實拍影片直接放到你自己的 Google Drive 案件資料夾。使用手機的 Google Drive 上傳功能；手機與網路支援時，可讓檔案在背景繼續上傳，不必停在表單，也不用逐張再傳一次。</p><p>填製作需求時確認預計上傳的照片與影片數量。若還在同步，系統會等待檔案齊全且可讀才開始製作；少檔或傳輸中斷會提示補傳。</p></details>
-<details><summary>3．選工作快選或自訂，再確認品牌</summary><p>用私人入口送出製作需求（不用再上傳照片或影片）。選一案或多案，再選工作快選，也可以自訂工作類型、風格及要做的成品。三合一 DM 不一定配日式；案場短片也能用你自己的風格名稱。最後確認版面、輸出項目與品牌素材。</p><p>自訂完成後，可以選「另存工作快選」並確認名稱；不選也能建立工單，不會自動加入或改掉原範本。不要把本案價格、地址或素材存進快選。</p><p>多案會分別製作，可逐案補充。每案保存自己的設定與範本版本，一案缺件不拖住另一案，不混用素材；設定衝突時會請你確認。</p></details>
-<details><summary>4．看成品、確認再用</summary><p>到你自己的 Google Drive，開啟該案「成品」預覽或下載，核對價格、坪數、格局、品牌與畫面後再使用。範本或品牌之後改版，不會偷偷改變這張工單或已交付成品。</p></details></section>
-<section aria-labelledby="revise"><h2 id="revise">成品要修改？不用重新送整案</h2><details open><summary>從指定成品按「要求修改」</summary><p>只填這次要改的部分，並確認你看到的版本。修訂沿用原工單設定；想換範本或品牌請明確指定。新版另存，舊版保留；只改 DM，不重做社群圖或影片。這輪設定也不會自動變成新的工作快選。</p></details></section>
-<section aria-labelledby="status"><h2 id="status">賣掉了、到期了，記得回報</h2><p>回「我的案件」更新自己成交、同業成交、暫停或約期變更。已停賣的案件先不要繼續製作或使用舊廣告；回報不會自動刪掉歷史檔案。</p></section>
+├ 作品範例（待分析，客製時使用）
+├ 作品範例（封存）
+└ 案件／各案原始素材與成品</div></section>
+<section aria-labelledby="templates"><h2 id="templates">客製範本：最重要的是試做與磨合</h2>
+<p>美圖冒泡會協助把你喜歡的作品整理成可以重複使用的做法。圖片範本包含版面、文字位置、配色、物件照及素材配置；影片範本包含挑選片段方式、節奏、字幕、轉場與尾卡。</p>
+<ol><li>看範本分析及建議，確認哪些規則要保留、哪些要人工調整。</li><li>選實際案件試做。直接告訴我們哪裡需要修改，例如「人物放右下角」、「姓名再大一點」或「片尾加總價、坪數」。</li><li>人工協助修訂範本指示，再用不同物件試做，確認能在新案件得到一致、可接受的結果。這不是只修好一張圖，而是讓做法能重現。</li><li>你確認滿意後，才儲存為可日常套用的正式範本，加入自己的工作快選。工作類型（做什麼）與風格（怎麼呈現）可以分開設定。</li></ol>
+<p>範本確認前不會自動正式啟用。已確認的範本可保留版本；待分析作品可由你自行移到封存，不會自動刪原件，品牌素材請長期保留。</p></section>
+<section aria-labelledby="steps"><h2 id="steps">範本準備好，日常工作只要四步</h2>
+<details open><summary>1．建立或選擇案件</summary><p>到私人「我的案件」填案號、案名和案件資料夾，補上簽約日、銷售期間和約別。同一間房子只建一次，追加製作時選原案。</p></details>
+<details open><summary>2．拍照、錄影後，直接上傳到本案</summary><p>把物件 PDF、照片和實拍影片放到自己 Google Drive 的案件資料夾；手機與網路支援時可在背景上傳，不需要守著表單，也不用逐張再上傳。</p><p>送需求時確認預計上傳的照片與影片數量。檔案齊全且可讀才開始製作。</p></details>
+<details open><summary>3．選已確認的範本，填當次需求</summary><p>在私人入口選一案或多案、圖片／影片／文件類型及已可用範本，確認品牌素材與當次特殊交代，例如「這次主打採光」。美圖冒泡依範本和工單執行，不必重新說明整個設計。</p><p>多案分別製作、不混用資料。如果你想嘗試新的風格，先提出客製範本需求或安排試做；不要把單次交代直接當成永久設定。</p></details>
+<details><summary>4．查看成品、確認再使用</summary><p>到自己 Google Drive 的本案「成品」預覽或下載。先核對價格、坪數、格局、身份及必要廣告標示，再自行使用。範本或品牌改版不會偷偷修改已交付成品。</p></details></section>
+<section aria-labelledby="revise"><h2 id="revise">成品想修改，或是範本想調整？</h2>
+<details open><summary>只修改這一次的成品</summary><p>從指定成品提出修改，寫清楚這次要改的部分及版本。新版另存，舊版保留；只改 DM 不必重做影片。一次修改不會自動改掉你的正式範本。</p></details>
+<details><summary>以後每一案都要改成這樣</summary><p>明確提出修改範本，經人工協助試做並確認新版本後，才套用到後續工單。原版依然保留，不回頭改舊成品。</p></details></section>
+<section aria-labelledby="status"><h2 id="status">賣掉了、到期了，記得回報</h2><p>回「我的案件」更新自己成交、同業成交、暫停或約期變更。已停賣案件不再製作或使用舊售屋廣告；如需賀成交文宣，須選對應用途及已核實的案件狀態。回報不會刪除歷史檔案。</p></section>
 <section aria-labelledby="check-title"><h2 id="check-title">開通後，送件前勾一下</h2><form id="checkform"><fieldset class="check"><legend>給自己檢查用，不會送出資料。</legend>
-<label><input type="checkbox"> 已建立自己的美圖冒泡資料夾，並分享給開通通知指定的帳號</label>
-<label><input type="checkbox"> 已收到正式開通通知，私人入口可用</label>
-<label><input type="checkbox"> 選的是正確案件，銷售狀態已更新</label>
-<label><input type="checkbox"> 本案 PDF、照片及影片已加入上傳，並確認預計檔案數量</label>
-<label><input type="checkbox"> 工作類型、風格與輸出項目已確認</label>
-<label><input type="checkbox"> 已選正確品牌素材；沒有挪用舊案或別人的素材</label>
-<label><input type="checkbox"> 是否另存工作快選，由我明確決定</label>
-<label><input type="checkbox"> 已確認版本與逐案交代，知道成品要先審閱</label>
+<label><input type="checkbox"> 已建立自己的資料夾，僅分享給開通通知指定帳號</label>
+<label><input type="checkbox"> 已收到開通通知，私人入口可用</label>
+<label><input type="checkbox"> 品牌素材、形象照與需要的公版已自行準備並確認</label>
+<label><input type="checkbox"> 使用已開放的現成範本，或已完成磨合的客製範本</label>
+<label><input type="checkbox"> 已選正確案件，並回報最新銷售狀態</label>
+<label><input type="checkbox"> 本案原始素材已上傳，確認預計檔案數量</label>
+<label><input type="checkbox"> 製作項目、範本、品牌與當次特殊需求已確認</label>
+<label><input type="checkbox"> 知道成品需自行審閱，修改成品與修改範本是兩件事</label>
 </fieldset><div class="report" role="status" id="report">已核對 0／8 項。</div><button type="reset">清空勾選</button></form></section>
-</main><footer>美圖冒泡｜這個網頁只作說明，不收資料。正式開通前請勿送件。</footer>
+</main><footer>美圖冒泡｜讓已確認的設計重複發揮價值。本頁只作說明，不收件。</footer>
 <script>
 const form=document.getElementById('checkform'),report=document.getElementById('report');
 function render(){const n=form.querySelectorAll('input:checked').length,total=form.querySelectorAll('input[type=checkbox]').length;report.textContent=n===total?'檢查已完成。本頁不送件；目前尚未正式開通，請等待通知與私人入口。':'已核對 '+n+'／'+total+' 項。';}
